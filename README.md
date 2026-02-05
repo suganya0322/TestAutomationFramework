@@ -11,6 +11,17 @@ This project is a UI test automation framework using Java, Maven, Selenium WebDr
 - Java 11 or higher
 - Maven 3.6+
 
+## Configuration
+
+The framework uses property files to manage environment-specific settings. These can be found in src/test/resources.
+
+### Key Properties:
+```
+app.url: The base URL of the application under test (e.g., SIT environment).
+browser: Defines the target browser (Supported values: chrome, edge).
+timeout.seconds: Global explicit/implicit wait configuration.
+```
+
 ## Setup
 1. Clone the repository
 2. Run `mvn clean install` to build and execute tests
